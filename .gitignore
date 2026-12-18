@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+dataset/
+unknown_faces/
+data/
+models/
+reports/
+*.pkl
+*.db
