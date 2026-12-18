@@ -1,0 +1,14 @@
+,precision,recall,f1-score,support
+Karem,1.0,1.0,1.0,32.0
+Mena,1.0,1.0,1.0,35.0
+kero,1.0,1.0,1.0,33.0
+lfw_Tom_Ridge,1.0,1.0,1.0,33.0
+lfw_Tony_Blair,1.0,1.0,1.0,39.0
+lfw_Vicente_Fox,1.0,1.0,1.0,28.0
+lfw_Vladimir_Putin,1.0,1.0,1.0,38.0
+menasa,1.0,1.0,1.0,32.0
+michael,1.0,1.0,1.0,63.0
+michael_M,1.0,1.0,1.0,35.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,368.0
+weighted avg,1.0,1.0,1.0,368.0

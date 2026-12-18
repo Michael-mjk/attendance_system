@@ -1,0 +1,7 @@
+model,accuracy,acc_std,macro_f1
+DecisionTree (baseline),0.9754539044597216,0.011654236566356831,0.9751442634443721
+kNN,1.0,0.0,1.0
+RandomForest,1.0,0.0,1.0
+MLP,1.0,0.0,1.0
+SoftVoting,1.0,0.0,1.0
+Stacking,1.0,0.0,1.0
