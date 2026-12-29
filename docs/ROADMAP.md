@@ -6,7 +6,7 @@ This is a working prototype for a single classroom machine. The list below is wh
 
 **Recognition**
 - One global confidence threshold for every student. A thinly enrolled student is rejected more often than a well enrolled one.
-- The open-set decision uses confidence alone. The distance from the embedding to the predicted student's centroid is computed during calibration but is not used at recognition time.
+- The open-set decision uses the ensemble confidence alone. Nothing measures how far a face sits from the predicted student's centroid, which is what would catch a confidently wrong match.
 - Enrollment is one photo session per student. There is no way to add photos to an existing student without repeating the whole capture flow.
 - No handling of identical twins, heavy occlusion (masks, hands), or a student looking away from the camera.
 
@@ -28,7 +28,7 @@ This is a working prototype for a single classroom machine. The list below is wh
 
 ## Planned work
 
-1. **Fuse the distance gate into recognition.** Store the centroid distance threshold next to the confidence threshold and require both in `live.py`, as the calibration step already computes the ingredients.
+1. **Add a distance gate to recognition.** `clean_outliers` already fits a centroid per student, so recording the distance distribution next to the confidence threshold and requiring both in `live.py` is a small change with a clear gain against impostors.
 2. **Tests.** Unit tests for `full_proba`, `clean_outliers`, `pick_threshold` and `mark_attendance`; a smoke test that runs `make_demo_data.py` then `train.py` on synthetic embeddings.
 3. **Pin dependencies.** A `requirements.lock` produced from a known-good environment, plus the Python and library versions recorded in the model package.
 4. **Per-student thresholds.** Calibrate per student with a fallback to the global value, and surface the weakest enrolled students in the dashboard.
