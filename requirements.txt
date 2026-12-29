@@ -1,8 +1,29 @@
+# Smart Attendance System dependencies
+#
+# Python 3.11+ is required.
+#
+# dlib compiles from source on Linux and macOS and needs cmake plus a C++ toolchain:
+#   Ubuntu/Debian: sudo apt-get install -y build-essential cmake libopenblas-dev liblapack-dev
+#   macOS:         brew install cmake
+# On Windows, install dlib and opencv from conda-forge first, then this file:
+#   conda install -c conda-forge dlib opencv -y
+# See docs/SETUP.md for the full walkthrough.
+
+# Numerics and data handling
 numpy
 pandas
-scikit-learn
-matplotlib
+
+# Face detection, embeddings and image capture
 opencv-python
+dlib
 face_recognition
-streamlit
+
+# Modelling and evaluation
+scikit-learn
+
+# Reporting and export
+matplotlib
 openpyxl
+
+# Dashboard
+streamlit
